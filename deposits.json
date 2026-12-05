@@ -1394,7 +1394,7 @@
         "min_amount": 500,
         "max_amount": 999999,
         "can_withdraw": "false",
-        "extra_info": "Depozit clasic\n<b>Promotie pana la data de 27.11.2026 pentru sume noi aduse in cont si clienti noi</b>\nSe poate aplica si online"
+        "extra_info": "Depozit clasic\n<b>Promotie pana la data de 31.12.2026 pentru sume noi aduse in cont si clienti noi</b>\nSe poate aplica si online"
     },
     {
         "bank_name": "Exim",
@@ -1746,7 +1746,7 @@
         "min_amount": 200,
         "max_amount": 250000,
         "can_withdraw": "false",
-        "extra_info": "Depozit promo in agentie sau online pana la data de 30.11.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
+        "extra_info": "Depozit promo in agentie sau online pana la data de 30.12.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
     },
     {
         "bank_name": "Garanti",
@@ -1770,7 +1770,7 @@
         "min_amount": 200,
         "max_amount": 250000,
         "can_withdraw": "false",
-        "extra_info": "Depozit promo in agentie sau online pana la data de 30.11.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
+        "extra_info": "Depozit promo in agentie sau online pana la data de 30.12.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
     },
     {
         "bank_name": "Garanti",
@@ -1798,7 +1798,7 @@
         "min_amount": 200,
         "max_amount": 250000,
         "can_withdraw": "false",
-        "extra_info": "Depozit promo in agentie sau online pana la data de 30.11.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
+        "extra_info": "Depozit promo in agentie sau online pana la data de 30.12.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
     },
     {
         "bank_name": "Garanti",
@@ -1830,7 +1830,7 @@
         "min_amount": 200,
         "max_amount": 250000,
         "can_withdraw": "false",
-        "extra_info": "Depozit promo in agentie sau online pana la data de 30.11.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
+        "extra_info": "Depozit promo in agentie sau online pana la data de 30.12.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
     },
     {
         "bank_name": "Garanti",
@@ -2942,21 +2942,6 @@
         "bank_name": "Patria",
         "bank_url": "https://www.patriabank.ro/d/2510",
         "deposit_interest_rate": {
-            "value": 6.60,
-            "history": []
-        },
-        "interest_after_min": 6.60,
-        "min_period": 4,
-        "max_period": 4,
-        "min_amount": 100,
-        "max_amount": 999999,
-        "can_withdraw": "false",
-        "extra_info": "Depozit clasic online\nPromotie pana la data de 31.10.2026\n<b>Se acorda o singura data, doar pentru primul depozit deschis online!</b>\nDobanda se acorda la scadenta\nSe poate opta pentru plata dobanzii lunar, cu o penalizare de 0,1% din dobanda\nLa lichidarea depozitului inainte de termen se vor retine dobanzile lunare platite daca s-a optat pentru ele"
-    },
-    {
-        "bank_name": "Patria",
-        "bank_url": "https://www.patriabank.ro/d/2510",
-        "deposit_interest_rate": {
             "value": 5.25,
             "history": [
                 {
@@ -3010,21 +2995,6 @@
         "max_amount": 999999,
         "can_withdraw": "false",
         "extra_info": "Depozit clasic\nDobanda se acorda la scadenta\n<b>Se poate opta pentru plata dobanzii lunar, cu o penalizare de 0,1% din dobanda\nLa lichidarea depozitului inainte de termen se vor retine dobanzile lunare platite daca s-a optat pentru ele</b>"
-    },
-    {
-        "bank_name": "Patria",
-        "bank_url": "https://www.patriabank.ro/d/2509",
-        "deposit_interest_rate": {
-            "value": 6.60,
-            "history": []
-        },
-        "interest_after_min": 6.60,
-        "min_period": 4,
-        "max_period": 4,
-        "min_amount": 100,
-        "max_amount": 999999,
-        "can_withdraw": "false",
-        "extra_info": "Depozit clasic\nPromotie pana la data de 31.10.2026\nDobanda se acorda la scadenta\n<b>Se poate opta pentru plata dobanzii lunar, cu o penalizare de 0,1% din dobanda\nLa lichidarea depozitului inainte de termen se vor retine dobanzile lunare platite daca s-a optat pentru ele</b>"
     },
     {
         "bank_name": "Patria",
@@ -3189,19 +3159,15 @@
         "bank_name": "ProCredit",
         "bank_url": "https://www.procreditbank.ro/persoane-fizice/depozit-la-termen/",
         "deposit_interest_rate": {
-            "value": 6.70,
+            "value": 6.80,
             "history": [
                 {
                     "value": 7.15,
                     "date": "2026-09-31"
-                },
-                {
-                    "value": 6.80,
-                    "date": "2026-11-03"
                 }
             ]
         },
-        "interest_after_min": 6.70,
+        "interest_after_min": 6.80,
         "min_period": 9,
         "max_period": 9,
         "min_amount": 100,
