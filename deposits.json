@@ -238,7 +238,7 @@
     },
     {
         "bank_name": "ING",
-        "bank_url": "https://ing.ro/persoane-fizice/economii-si-investitii/ing-economii-si-depozite-la-termen",
+        "bank_url": "https://ing.ro/persoane-fizice/economii-si-investitii/ing-economii-si-depozite-la-termen#depozite-la-termen",
         "deposit_interest_rate": {
             "value": 2.0,
             "history": []
@@ -747,7 +747,7 @@
         "min_amount": 500,
         "max_amount": 999999,
         "can_withdraw": "false",
-        "extra_info": "Depozit promotional online, nivel Pro\n<b>Doar pentru fonduri noi</b>\nPana la data de 31.12.2026\n"
+        "extra_info": "Depozit promotional online, nivel Pro\n<b>Doar pentru fonduri noi</b>\nPana la data de 31.03.2026\n"
     },
     {
         "bank_name": "BCR",
@@ -1718,9 +1718,9 @@
     },
     {
         "bank_name": "Garanti",
-        "bank_url": "https://www.garantibbva.ro/campanii-curente-online/campania-fonduri-noi-la-depozite-20-aprilie-20-iunie-2026/",
+        "bank_url": "https://www.garantibbva.ro/campanii-curente-online/campania-fonduri-noi-la-depozite-14-dec-2026-31-ian-2027/",
         "deposit_interest_rate": {
-            "value": 6.40,
+            "value": 5.40,
             "history": [
                 {
                     "value": 6.25,
@@ -1737,22 +1737,26 @@
                 {
                     "value": 6.45,
                     "date": "2026-11-01"
+                },
+                {
+                    "value": 6.40,
+                    "date": "2026-12-14"
                 }
             ]
         },
-        "interest_after_min": 6.40,
+        "interest_after_min": 5.40,
         "min_period": 1,
         "max_period": 1,
         "min_amount": 200,
         "max_amount": 250000,
         "can_withdraw": "false",
-        "extra_info": "Depozit promo in agentie sau online pana la data de 30.12.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
+        "extra_info": "Depozit promo in agentie sau online pana la data de 31.01.2027\nPentru fonduri noi dupa 13.12.2026\nDobanda se acorda la scadenta"
     },
     {
         "bank_name": "Garanti",
-        "bank_url": "https://www.garantibbva.ro/campanii-curente-online/campania-fonduri-noi-la-depozite-20-aprilie-20-iunie-2026/",
+        "bank_url": "https://www.garantibbva.ro/campanii-curente-online/campania-fonduri-noi-la-depozite-14-dec-2026-31-ian-2027/",
         "deposit_interest_rate": {
-            "value": 6.50,
+            "value": 6.20,
             "history": [
                 {
                     "value": 6.45,
@@ -1761,22 +1765,26 @@
                 {
                     "value": 6.60,
                     "date": "2026-09-01"
+                },
+                {
+                    "value": 6.50,
+                    "date": "2026-12-14"
                 }
             ]
         },
-        "interest_after_min": 6.50,
+        "interest_after_min": 6.20,
         "min_period": 3,
         "max_period": 3,
         "min_amount": 200,
         "max_amount": 250000,
         "can_withdraw": "false",
-        "extra_info": "Depozit promo in agentie sau online pana la data de 30.12.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
+        "extra_info": "Depozit promo in agentie sau online pana la data de 31.01.2027\nPentru fonduri noi dupa 13.12.2026\nDobanda se acorda la scadenta"
     },
     {
         "bank_name": "Garanti",
-        "bank_url": "https://www.garantibbva.ro/campanii-curente-online/campania-fonduri-noi-la-depozite-20-aprilie-20-iunie-2026/",
+        "bank_url": "https://www.garantibbva.ro/campanii-curente-online/campania-fonduri-noi-la-depozite-14-dec-2026-31-ian-2027/",
         "deposit_interest_rate": {
-            "value": 6.45,
+            "value": 6.40,
             "history": [
                 {
                     "value": 6.10,
@@ -1789,20 +1797,24 @@
                 {
                     "value": 6.55,
                     "date": "2026-09-01"
+                },
+                {
+                    "value": 6.45,
+                    "date": "2026-12-14"
                 }
             ]
         },
-        "interest_after_min": 6.45,
+        "interest_after_min": 6.40,
         "min_period": 6,
         "max_period": 6,
         "min_amount": 200,
         "max_amount": 250000,
         "can_withdraw": "false",
-        "extra_info": "Depozit promo in agentie sau online pana la data de 30.12.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
+        "extra_info": "Depozit promo in agentie sau online pana la data de 31.01.2027\nPentru fonduri noi dupa 13.12.2026\nDobanda se acorda la scadenta"
     },
     {
         "bank_name": "Garanti",
-        "bank_url": "https://www.garantibbva.ro/campanii-curente-online/campania-fonduri-noi-la-depozite-20-aprilie-20-iunie-2026/",
+        "bank_url": "https://www.garantibbva.ro/campanii-curente-online/campania-fonduri-noi-la-depozite-14-dec-2026-31-ian-2027/",
         "deposit_interest_rate": {
             "value": 6.50,
             "history": [
@@ -1830,7 +1842,7 @@
         "min_amount": 200,
         "max_amount": 250000,
         "can_withdraw": "false",
-        "extra_info": "Depozit promo in agentie sau online pana la data de 30.12.2026\nPentru fonduri noi dupa 02.08.2026\nDobanda se acorda la scadenta"
+        "extra_info": "Depozit promo in agentie sau online pana la data de 31.01.2027\nPentru fonduri noi dupa 13.12.2026\nDobanda se acorda la scadenta"
     },
     {
         "bank_name": "Garanti",
@@ -2009,7 +2021,7 @@
     },
     {
         "bank_name": "ING",
-        "bank_url": "https://ing.ro/persoane-fizice/economii-si-investitii/ing-economii-si-depozite-la-termen#depozite-la-termen",
+        "bank_url": "https://ing.ro/persoane-fizice/economii-si-investitii/ing-economii-si-depozite-la-termen#depozite-la-termen#depozite-la-termen",
         "deposit_interest_rate": {
             "value": 4.00,
             "history": [
@@ -2045,7 +2057,7 @@
     },
     {
         "bank_name": "ING",
-        "bank_url": "https://ing.ro/persoane-fizice/economii-si-investitii/ing-economii-si-depozite-la-termen#depozite-la-termen",
+        "bank_url": "https://ing.ro/persoane-fizice/economii-si-investitii/ing-economii-si-depozite-la-termen#depozite-la-termen#depozite-la-termen",
         "deposit_interest_rate": {
             "value": 4.50,
             "history": [
@@ -2081,7 +2093,7 @@
     },
     {
         "bank_name": "ING",
-        "bank_url": "https://ing.ro/persoane-fizice/economii-si-investitii/ing-economii-si-depozite-la-termen#depozite-la-termen",
+        "bank_url": "https://ing.ro/persoane-fizice/economii-si-investitii/ing-economii-si-depozite-la-termen#depozite-la-termen#depozite-la-termen",
         "deposit_interest_rate": {
             "value": 5.00,
             "history": [
@@ -3540,6 +3552,21 @@
         "max_amount": 999999,
         "can_withdraw": "false",
         "extra_info": "<b>Doar pentru clientii Premium</b>\nDepozit clasic online\nPlata dobanzii se face la scadenta"
+    },
+    {
+        "bank_name": "Raiffeisen",
+        "bank_url": "https://www.raiffeisen.ro/ro/persoane-fizice/produsele-noastre/economii/depozit-cu-depuneri-ulterioare.html",
+        "deposit_interest_rate": {
+            "value": 6.20,
+            "history": []
+        },
+        "interest_after_min": 6.20,
+        "min_period": 6,
+        "max_period": 6,
+        "min_amount": 500,
+        "max_amount": 999999,
+        "can_withdraw": "false",
+        "extra_info": "<b>Doar prin programul Depozit Plus Investitii</b>\nTrebuie o subscriere de min 500 lei in fondul administrat de banca\nDepozitul trebuie constituit in aceeasi zi cu subscrierea cu aceeasi suma cu a subscrierii"
     },
     {
         "bank_name": "TBI",
