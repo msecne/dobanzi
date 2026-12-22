@@ -997,7 +997,7 @@
         "bank_name": "CEC",
         "bank_url": "https://www.cec.ro/persoane-fizice/depozite/dobanzi-depozite-lei",
         "deposit_interest_rate": {
-            "value": 4.60,
+            "value": 6.00,
             "history": [
                 {
                     "value": 6.10,
@@ -1014,16 +1014,20 @@
                 {
                     "value": 4.85,
                     "date": "2026-07-05"
+                },
+                {
+                    "value": 4.60,
+                    "date": "2026-07-05"
                 }
             ]
         },
-        "interest_after_min": 4.60,
+        "interest_after_min": 6.00,
         "min_period": 5,
         "max_period": 5,
         "min_amount": 300,
         "max_amount": 999999,
         "can_withdraw": "false",
-        "extra_info": "Depozit online\nDobanda se plateste si capitalizeaza anual"
+        "extra_info": "Depozit online\n<b>Promo pana la data de 20.01.2027</b>\nDobanda se plateste si capitalizeaza anual"
     },
     {
         "bank_name": "CEC",
