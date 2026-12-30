@@ -3123,7 +3123,7 @@
         "bank_name": "ProCredit",
         "bank_url": "https://www.procreditbank.ro/persoane-fizice/depozit-la-termen/",
         "deposit_interest_rate": {
-            "value": 6.70,
+            "value": 6.80,
             "history": [
                 {
                     "value": 7.30,
@@ -3160,10 +3160,14 @@
                 {
                     "value": 6.80,
                     "date": "2026-09-31"
+                },
+                {
+                    "value": 6.70,
+                    "date": "2026-12-30"
                 }
             ]
         },
-        "interest_after_min": 6.70,
+        "interest_after_min": 6.80,
         "min_period": 6,
         "max_period": 8,
         "min_amount": 100,
@@ -3175,15 +3179,19 @@
         "bank_name": "ProCredit",
         "bank_url": "https://www.procreditbank.ro/persoane-fizice/depozit-la-termen/",
         "deposit_interest_rate": {
-            "value": 6.80,
+            "value": 7.00,
             "history": [
                 {
                     "value": 7.15,
                     "date": "2026-09-31"
+                },
+                {
+                    "value": 6.80,
+                    "date": "2026-12-30"
                 }
             ]
         },
-        "interest_after_min": 6.80,
+        "interest_after_min": 7.00,
         "min_period": 9,
         "max_period": 9,
         "min_amount": 100,
