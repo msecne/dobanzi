@@ -269,7 +269,11 @@
 
 
       var table = document.getElementById('results');
-      table.innerHTML = '<thead><tr><th>Numele bancii</th><th>Rata dobanzii</th><th>Perioada minima</th><th>Suma minima</th><th>Suma maxima</th><th>Permite retrageri</th><th>Extra detalii</th><th>Link oferta</th></tr></thead><tbody>' + data.map(item => '<tr><td>' + item.bank_name + '</td><td>' + item.deposit_interest_rate.value + '</td><td>' + item.min_period + '</td><td>' + item.min_amount + '</td><td>' + item.max_amount + '</td><td>' + item.can_withdraw + '</td><td class="extra-info">' + (item.extra_info ? item.extra_info.replace(/\\n/g, '\n') : 'Nimic') + '</td><td>' + (item.bank_url ? item.bank_url : 'Nimic') + '</td></tr>').join('') + '</tbody>';
+      table.innerHTML = '<thead><tr><th>Numele bancii</th><th>Rata dobanzii</th><th>Dobanda neta</th><th>Perioada minima</th><th>Suma minima</th><th>Suma maxima</th><th>Permite retrageri</th><th>Extra detalii</th><th>Link oferta</th></tr></thead><tbody>' + data.map(item => {
+        var rate = item.deposit_interest_rate.value;
+        var netRate = item.bank_name.toLowerCase().startsWith("ministerul") ? rate : parseFloat((rate * 0.9).toFixed(10));
+        return '<tr><td>' + item.bank_name + '</td><td>' + rate + '</td><td>' + netRate + '</td><td>' + item.min_period + '</td><td>' + item.min_amount + '</td><td>' + item.max_amount + '</td><td>' + item.can_withdraw + '</td><td class="extra-info">' + (item.extra_info ? item.extra_info.replace(/\\n/g, '\n') : 'Nimic') + '</td><td>' + (item.bank_url ? item.bank_url : 'Nimic') + '</td></tr>';
+      }).join('') + '</tbody>';
 
       table.style.width = '95vw';
 
